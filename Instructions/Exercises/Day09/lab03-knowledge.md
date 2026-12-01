@@ -86,13 +86,13 @@ In this exercise, you will create a Dataverse table that will be used as a knowl
 
 5. **In the Get started with Copilot dialog**, select the **Horizontal Sliders Icon ☷**, and then select **One table**. After selecting **One table**, click anywhere outside the dialog to return to the **Tables** page. 
 
-   ![Table options in the Maker portal.](../../media/dataverse-table-options.png)
-
 6. In the *Describe the tables you want Copilot to build* text box, enter the following prompt:
 
    ```prompt
    A table to store and process expense claims with an Expense Title, Expense Type (Accommodation, Meals, Entertainment or Travel), Expense Date, Submission Date, Approved Date, Amount Requested, Amount Approved, and Expense Status (Submitted, Evaluating, Approved, Rejected).
    ```
+
+   ![Table options in the Maker portal.](../../media/dataverse-table-options.png)
 
 7. Select **Generate**.
   
