@@ -70,30 +70,40 @@ In this exercise, you will create a Dataverse table that will be used as a knowl
 
 1. In the left-hand navigation in the **Maker portal**, select **Tables**.
 
+1. Select the **Get started with Copilot** tile, then select **Create**. Wait for 1–2 minutes while your environment is being set up.
+
    ![Dataverse Tables in the Maker portal.](../../media/dataverse-tables.png)
 
-1. Select the **Get started with Copilot** tile, then select **Create**. Wait for 1–2 minutes while your developer environment is being set up.
+> [!CAUTION]
+> If you see any popup saying **"You don't have permission to create here. Create a free developer environment to build and test"**.
+>
+> Follow these steps:
+> 1. Click **No** on the popup.
+> 2. Refresh your browser.
+> 3. Open the environment selector and choose your previously created **Trial environment**.
+>
+> **Note:** The existing Trial environment is sufficient for this lab. You do not need to create a separate Developer environment.
 
-1. **In the Get started with Copilot dialog**, select the **Horizontal Sliders Icon ☷**, and then select **One table**. After selecting **One table**, click anywhere outside the dialog to return to the **Tables** page. 
+5. **In the Get started with Copilot dialog**, select the **Horizontal Sliders Icon ☷**, and then select **One table**. After selecting **One table**, click anywhere outside the dialog to return to the **Tables** page. 
 
    ![Table options in the Maker portal.](../../media/dataverse-table-options.png)
 
-1. In the *Describe the tables you want Copilot to build* text box, enter the following prompt:
+6. In the *Describe the tables you want Copilot to build* text box, enter the following prompt:
 
    ```prompt
    A table to store and process expense claims with an Expense Title, Expense Type (Accommodation, Meals, Entertainment or Travel), Expense Date, Submission Date, Approved Date, Amount Requested, Amount Approved, and Expense Status (Submitted, Evaluating, Approved, Rejected).
    ```
 
-1. Select **Generate**.
+7. Select **Generate**.
   
-    > [!NOTE]
-    > The generated table schema may vary slightly from the screenshot shown in this lab. Minor differences in column naming or formatting are expected.
+> [!NOTE]
+> The generated table schema may vary slightly from the screenshot shown in this lab. Minor differences in column naming or formatting are expected.
 
-1. **A table will be created.** Note down the table name somewhere convenient, such as in a Notepad file, as you will need it in the following steps.
+8. **A table will be created.** Note down the table name somewhere convenient, such as in a Notepad file, as you will need it in the following steps.
 
    ![Proposed table.](../../media/dataverse-table-proposed.png)
 
-1. Select **Save and exit** and select **Save and exit** again.
+9. Select **Save and exit** and select **Save and exit** again.
 
 ## Exercise 2 - Create an agent
 
